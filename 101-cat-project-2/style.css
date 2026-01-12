@@ -1,0 +1,142 @@
+*{
+    margin:0;
+}
+
+body {
+ 
+    margin:0;
+    font-family:"Monserrat",sans-serif ;
+    font-style:normal;
+    background-color:#219ebc;
+    color:rgba(255, 255, 255, 0.904);
+
+  
+  
+}
+
+a{
+    color:rgba(255, 255, 255, 0.904);
+}
+
+img {
+    max-width:100%;
+}
+
+.site-header {
+    background-color:#8ecae6;
+    padding:20px;
+    color:white;
+    border-radius:5px;
+
+    
+}
+
+
+
+.menu li {
+    list-style:none;
+}
+
+.menu-link-container {
+    display:flex;
+    justify-content:end;
+    gap:10px;
+}
+
+.menu-link a {
+    text-decoration: none;
+    font-weight:600;
+}
+
+.submit-btn {
+    
+    text-decoration:none;
+    padding:10px;
+    font-weight:700;  
+    border-radius:5%;
+    background:#fb8500;;
+    
+}
+
+main{
+    width:80%;
+    text-align: center;
+    margin:100px auto 100px auto;
+    
+    
+}
+
+
+main h2{
+    font-size:40px;
+
+}
+
+main p{
+    font-size:14px;
+    color:white;
+    margin-top:20px;
+}
+
+main img{
+        margin-top:10px;
+        border-radius:5px;
+}
+
+
+    /*gallery*/
+.card-container {
+    display:flex;
+        
+    justify-content: space-between; /* Distributes space evenly */
+        
+    height:300px;
+    width:100%;
+    padding: 10px;
+    
+
+}
+.card {
+    background-color:#fb8500;
+    width:10%;
+    display:Flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;   
+    font-weight: bold;
+    color: white;
+    border-radius: 10px;
+    
+    
+}
+
+.card img {
+    border-radius:3px;
+}
+
+.card h2 {
+    font-size: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
